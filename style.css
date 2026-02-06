@@ -1,0 +1,138 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #EBEBE0;
+}
+
+/* ====== LOGO ====== */
+.logo {
+  text-align: center;
+  margin-top: 20px;
+}
+
+/* ====== TITLE ====== */
+h1 {
+  text-align: center;
+  font-size: 3em;
+  margin: 10px 0 20px 0;
+}
+
+/* ====== NAV BAR ====== */
+nav {
+  background-color: #63B4C9;
+  padding: 20px 0; /* 20px height shown in mockup */
+}
+
+nav ul {
+  list-style: none;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+
+nav li {
+  display: inline;
+  margin: 0 20px;
+}
+
+nav a {
+  text-decoration: none;
+  color: white;
+  font-size: medium;
+}
+
+/* ====== MAIN CONTAINER ====== */
+.content {
+  width: 70%;                /* 70% width as shown */
+  margin: 30px auto;         /* 30px top/bottom */
+  background-color: #C5BCAB;
+  padding: 30px;             /* 30px inner padding */
+  display: flex;
+  gap: 20px;                 /* 20px gap between image & text */
+  border: 4px solid #4C3639;
+}
+
+/* ====== IMAGE SECTION ====== */
+.image-box {
+  width: 50%;
+  padding: 20px;             /* 20px inner spacing */
+  background-color: #FFFFFF;
+  margin-bottom: 40px;
+}
+
+.image-box img {
+  width: 100%;
+  border: 3px solid #4C3639;
+  display: block;
+}
+
+/* ====== TEXT SECTION ====== */
+.text-box {
+  width: 50%;
+  padding: 20px;             /* 20px padding shown */
+  background-color: #EBEBE0;
+  font-size: medium;
+}
+
+.text-box p {
+  font-size: medium;
+  line-height: 1.6;
+}
+
+/* ====== FOOTER ====== */
+footer {
+  text-align: center;
+  font-size: 14px;
+  margin: 30px 0;            /* 30px bottom spacing */
+}
+
+.wrapper{
+  width: 70%;
+  margin: 0 auto;
+}
+.flex {
+  display: flex;
+  gap: 20px;
+}
+nav li {
+  margin: 0 15px;
+}
+
+nav a {
+  text-decoration: none;  /* removes underline */
+  color: #FFFFFF;
+  font-size: medium;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+
+@media (max-width: 1200px) {
+  body {
+    background: #dbeafe;
+  }
+
+  .content {
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 800px) {
+  body {
+    background: #fde68a;
+  }
+
+  .nav {
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+  }
+}
